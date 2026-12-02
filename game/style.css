@@ -1,20 +1,35 @@
 html, body {
   margin: 0;
   padding: 0;
-  background: #160a24;
-  height: 100%;
-  overflow: hidden;
+  background: #17102b;
+  color: #f6f1e3;
+  font-family: Georgia, 'Times New Roman', serif;
 }
-body {
+
+#wrap {
+  min-height: 100vh;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 10px;
+  padding: 18px 0;
+  box-sizing: border-box;
 }
-canvas#game {
-  width: min(100vw, 160vh);
+
+#stage {
+  width: min(96vw, 1280px);
   height: auto;
   aspect-ratio: 1280 / 800;
-  display: block;
-  background: #2b1055;
-  box-shadow: 0 0 64px rgba(255, 140, 66, 0.25);
+  background: #241243;
+  border: 3px solid #f2a65a;
+  border-radius: 6px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+}
+
+#hint {
+  margin: 0;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: #d9c9a8;
 }
